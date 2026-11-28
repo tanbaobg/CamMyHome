@@ -1,0 +1,10 @@
+app/
+releases/
+.git/
+.gradle/
+build/
+gradle.properties
+build.gradle.kts
+settings.gradle.kts
+local.properties
+README.md
